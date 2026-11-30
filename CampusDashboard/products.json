@@ -1,42 +1,7 @@
 [
-  {  "ID": "101",
-    "Product": "Laptop Pro ",
-    "Category": "Electronics",
-    "List price": "$1200",
-    "In stock ": "Yes"
-  }
-],
-
-[
-  {  "ID": "102",
-    "Product": "T-shirt Black ",
-    "Category": "Apparel",
-    "List price": "$25",
-    "In stock ": "No"
-  }
-],
-[
-  {  "ID": "103",
-    "Product": "Coffee Mug ",
-    "Category": "Home",
-    "List price": "$10",
-    "In stock ": "Yes"
-  }
-],
-[
-  {  "ID": "104",
-    "Product": "Smartphone X ",
-    "Category": "Electronics",
-    "List price": "$800",
-    "In stock ": "Yes"
-  }
-],
-
-[
-  {  "ID": "105",
-    "Product": "Jeans Blue ",
-    "Category": "Apparel",
-    "List price": "$75",
-    "In stock ": "Yes"
-  }
+  { "id": 101, "name": "Laptop Pro", "category": "Electronics", "price": 1200, "inStock": true },
+  { "id": 102, "name": "T-shirt Black", "category": "Apparel", "price": 25, "inStock": false },
+  { "id": 103, "name": "Coffee Mug", "category": "Home", "price": 10, "inStock": true },
+  { "id": 104, "name": "Smartphone X", "category": "Electronics", "price": 800, "inStock": true },
+  { "id": 105, "name": "Jeans Blue", "category": "Apparel", "price": 75, "inStock": true }
 ]
