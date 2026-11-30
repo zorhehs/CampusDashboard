@@ -4,16 +4,17 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>Campus Store</title>
- <link rel="stylesheet" href="styles/styles.css">
+ <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
- <h1> Customer Service Dashboard</h1>
+ <h1>Campus Store</h1>
  <nav>
  <ul>
  <li><a href="#home">Home</a></li>
  <li><a href="#products">Products</a></li>
+ <li><a href="#cart">Cart (<span id="cart-count">0</span>)</a></li>
  <li><a href="#contact">Contact</a></li>
  </ul>
  </nav>
@@ -21,8 +22,25 @@
 
 <main>
  <section id="home">
+ <div id="welcome">
+ <h2>Welcome to Campus Store!</h2>
+ <p id="welcome-text">Are you a new student? Get 15% off everything.</p>
+ <button id="yes-btn">Yes, I am new</button>
+ <button id="no-btn">No thanks</button>
+ </div>
+ </section>
+
+ <section id="products">
  <h2>Featured Products</h2>
  <div id="product-list"></div>
+ </section>
+
+ <section id="cart">
+ <h2>Your Cart</h2>
+ <ul id="cart-items"></ul>
+ <p id="cart-saved"></p>
+ <p id="cart-total">Total: $0.00</p>
+ <button id="clear-btn">Clear Cart</button>
  </section>
 
  <section id="contact">
@@ -33,6 +51,7 @@
  <textarea placeholder="Your Message" required></textarea>
  <button type="submit">Send</button>
  </form>
+ <p id="contact-msg"></p>
  </section>
 </main>
 
@@ -40,7 +59,7 @@
  <p>&copy; 2026 Campus Store</p>
 </footer>
 
-<script src="scripts/main.js"></script>
+<script src="main.js"></script>
 
 </body>
 </html>
