@@ -1,0 +1,8 @@
+[
+  {
+    "name": "T-Shirt",
+    "description": "Comfortable cotton t-shirt",
+    "price": 25,
+    "image": "../images/tshirt.jpg"
+  }
+]
