@@ -1,8 +1,42 @@
 [
-  {
-    "name": "T-Shirt",
-    "description": "Comfortable cotton t-shirt",
-    "price": 25,
-    "image": "../images/tshirt.jpg"
+  {  "ID": "101",
+    "Product": "Laptop Pro ",
+    "Category": "Electronics",
+    "List price": "$1200",
+    "In stock ": "Yes"
+  }
+],
+
+[
+  {  "ID": "102",
+    "Product": "T-shirt Black ",
+    "Category": "Apparel",
+    "List price": "$25",
+    "In stock ": "No"
+  }
+],
+[
+  {  "ID": "103",
+    "Product": "Coffee Mug ",
+    "Category": "Home",
+    "List price": "$10",
+    "In stock ": "Yes"
+  }
+],
+[
+  {  "ID": "104",
+    "Product": "Smartphone X ",
+    "Category": "Electronics",
+    "List price": "$800",
+    "In stock ": "Yes"
+  }
+],
+
+[
+  {  "ID": "105",
+    "Product": "Jeans Blue ",
+    "Category": "Apparel",
+    "List price": "$75",
+    "In stock ": "Yes"
   }
 ]
